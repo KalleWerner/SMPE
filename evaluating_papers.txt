@@ -13,4 +13,22 @@ Everything is misaligned and crooked. The graphs are ugly. Terrible, horrible. I
 I dislike the citation style. The abstract is gibberish and the Math is made up. There are spelling, grammar and punctuatoin errors. Concepts are introduced and authors are mentioned without any citation. This paper looks like it was written by someone who has only seen a few papers and who has never done any science or maths and now tried to pretend to know what they're doing. However, I really liked the line "Every student is aware that ˜w(d′′) ≥ 0"
 
 5) A Relational Model of Data for Large Shared Data Banks by Codd, 1970
+This paper describes how data bases still work today so I guess it's a very foundational paper. I looked it up and it has over 16000 citations!
 
+6) Chord: A Scalable Peer-to-Peer Lookup Protocol for Internet Applications by Stoica et al., 2003
+Looks like a legit paper. I've actually seen Fig. 4 before and I implemented something like that in a Distributed Networks class. I'm not sure if this is still used in modern times. 
+
+7) Deep Factorization Model for Robust Recommendation by Wang et al., 2022
+I recognice one of the authors, Wei Wang, from paper nr. 4. and it looks like it has the same issues. 
+
+8) Enhancing Sentiment Analysis through Text Classification Using Data Mining Approach by Zhang, 2024
+The publisher is IEEE so it can't be terrible. However, I see (somewhat) bad graphs and errors. For example, in the introduction, they call Neural Networks "brain organizations" and translate NLP to "normal language handling".
+
+9) A Machine Learning Approach for Anomaly Detection in Power Mixing Equipment Intelligent Bearing Fault Diagnosis by Fang et al., 2023
+Again IEEE, but I genuinely couldn't say what this paper is about. I believe it was poorly translated to English, most likely from Mandarin. Graphs and citations look fine at a quick glance.
+
+10) The unsuccessful self-treatment of a case of "writer's block" by Upper, 1974
+Funny.
+
+11) CONTRASTING CONGESTION CONTROL AND THE PRODUCER-CONSUMER PROBLEM USING PLEASEMAN by Wanli et al., 2013
+Formatting is off for literally every aspect of this paper.
